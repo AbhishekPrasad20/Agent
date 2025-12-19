@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-openai
+langchain-google-community
+google-api-python-client
+crewai
+openai
+python-dotenv
+requests
+PyPDF2
